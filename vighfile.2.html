@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+    <head>
+         <meta name="keywords"
+               content="HTML, CSS, Student Registration Form, Frontend Project">
+
+        <meta name="author"
+               content="Vighnesh Harekar">
+        <title>Student Information</title>
+        <style>
+            body{
+                        font-family:'Segoe UI', sans-serif;
+                        background-color: #f4f7f6;
+                        margin:0;
+                        padding:40px 20px;
+                }
+
+                form{
+                        max-width:650px;
+                        width:100%;
+                        margin:40px auto;
+                        background:#ffffff;
+                        padding:30px;
+                        border-radius:12px;
+                        box-shadow:0 4px 15px rgba(0,0,0,0.08);
+                }
+                
+                input:not([type="radio"]):not([type="checkbox"]),
+                select{
+                        width:100%;
+                        padding:10px 12px;
+                        margin-top:6px;
+                        margin-bottom:15px;
+                        border:1px solid #d1d5db;
+                        border-radius:6px;
+                        font-size:15px;
+                        box-sizing:border-box;
+                        outline:none;
+                        }                    
+                        
+                input:focus,
+                select:focus{
+                                border-color:#1a73e8;
+                                box-shadow:0 0 5px rgba(26,115,232,0.3);
+                                }
+
+                button{
+                        background:#1a73e8;
+                        color:white;
+                        border:none;
+                        padding:12px 25px;
+                        border-radius:6px;
+                        font-size:16px;
+                        cursor:pointer;
+                        transition:0.3s;
+                        box-shadow:0 3px 10px rgba(0,0,0,0.15);
+                        }
+
+                button:hover{
+                        background:#1558b0;
+                        transform:translateY(-1px);
+
+                        }
+                .button-container{
+                        text-align: right;
+                }
+                span{
+                        color:#e53935;
+                        font-weight:bold;
+                        font-size:16px;
+                        }
+
+                fieldset{
+                        border:none;
+                        background:#ffffff;
+                        border-radius:10px;
+                        padding:20px;
+                        margin-bottom:20px;
+                        box-shadow:0 2px 10px rgba(0,0,0,0.08);
+                        }   
+                legend{ 
+                        text-align: center;
+                        color: #1a73e8;
+                        font-size: 18px;
+                        font-weight:bold;
+                        padding:0 10px;
+                        }    
+                form:hover{
+                        box-shadow:0 10px 25px rgba(0,0,0,0.15);
+
+                }
+                 @media (max-width:768px){
+
+                        form{
+                              width:95%;
+                              padding:20px;
+                        }
+                 }
+
+                label{
+                        display: block;
+                        margin-bottom:6px;
+                        font-weight:600;
+                        }                
+                
+                *{
+                        transition: 0.3s;
+                }
+
+                .form-group{
+                        margin-bottom:20px;
+                }
+              
+        </style>
+    </head>
+    <body>
+        <form   action="vighfile.3.html"
+                target="_blank">
+            <fieldset>                  
+                <legend> Academic Information </legend> 
+                    <label for="enumber"> Enrollment Number: <span>*</span></label>
+                    <input type="text" name="enumber" id="enumber"
+                            pattern="[0-9]{8,10}"
+                            maxlength="10"
+                            required>  
+                  
+                    <label for="sid"> Student ID: <span>*</span></label>
+                    <input type="text" name="sid" id="sid"
+                            pattern="[0-9]{8,10}"
+                            maxlength="10"
+                            required>  
+
+                    <label for="CourseName"> Course Name: <span>*</span></label>
+                    <input type="text" name="CourseName" id="CourseName" 
+                            pattern="[A-Za-z0-9 .-]+"
+                            required>  
+
+                    <label for="Department"> Department: <span>*</span></label>
+                    <input type="text" name="Department" id="Department"
+                            pattern="[A-Za-z ]+"
+                            required>  
+
+                    <label for="cys"> Current Year / Semester: <span>*</span></label>
+                        <select required>
+                                <option value=""disabled selected>Select Semester</option>
+                                <option value="1st Semester">1st Semester</option>
+                                <option value="2nd Semester">2nd Semester</option>
+                                <option value="3rd Semester">3rd Semester</option>
+                                <option value="4th Semester">4th Semester</option>
+                                <option value="5th Semester">5th Semester</option>
+                                <option value="6th Semester">6th Semester</option>
+                                <option value="7th Semester">7th Semester</option>
+                                <option value="8th Semester">8th Semester</option>
+                        </select>  
+           
+                    <label for="psc"> Previous School/College: <span>*</span></label>
+                    <input type="text" name="psc" id="psc"
+                            pattern="[A-Za-z ]+"
+                            required>                  
+            </fieldset><hr>
+
+            <fieldset>
+                <legend> Parent / Guardian Information </legend>     
+
+                    <label for="fname"> Father Name: <span>*</span></label>
+                    <input type="text" name="fname" id="fname"
+                            required>  
+
+                    <label for="mname"> Mother Name: <span>*</span></label>
+                    <input type="text" name="mname" id="mname"
+                            required>  
+
+                    <label for="Occupation"> Occupation: <span>*</span></label>
+                    <input type="text" name="Occupation" id="Occupation"
+                            required>                  
+
+            </fieldset><hr>
+
+            <fieldset>
+                    <legend> Documents Upload </legend>             
+                    <label for="aip"> Aadhaar/ID Proof <span>*</span></label>
+                    <input type="file" name="aip" id="aip" accept="image/*"
+                            required>  
+             
+                    <label for="pm"> Previous Marksheet: <span>*</span></label>
+                    <input type="file" name="pm" id="pm" accept="image/*"
+                            required>  
+
+                    <label for="psp"> Passport Size Photo: <span>*</span></label>
+                    <input type="file" name="psp" id="psp" accept="image/*"
+                            required>  <hr>
+
+               <div class="button-container">
+                        <button type="submit"> Next </button>
+                    </div> 
+            </fieldset>
+        </form>
+    </body>
+</html>

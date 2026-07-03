@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="keywords"
+               content="HTML, CSS, Student Registration Form, Frontend Project">
+
+        <meta name="author"
+               content="Vighnesh Harekar">
+
+
+        <title>Student Information</title>
+        <style>
+                body{
+                        font-family:'Segoe UI', sans-serif;
+                        background-color: #f4f7f6;
+                        margin:0;
+                        padding:40px 20px;
+                }
+
+                form{
+                        max-width:650px;
+                        width:100%;
+                        margin:40px auto;
+                        background:#ffffff;
+                        padding:30px;
+                        border-radius:12px;
+                        box-shadow:0 4px 15px rgba(0,0,0,0.08);
+                }
+                h3{
+                        text-align: center;
+                        color: #2c3e50;
+                        font-size: 30px;
+                        margin-bottom: 25px;
+                }
+  
+
+                input:not([type="radio"]):not([type="checkbox"]),
+                select{
+                        width:100%;
+                        padding:10px 12px;
+                        margin-top:6px;
+                        margin-bottom:15px;
+                        border:1px solid #d1d5db;
+                        border-radius:6px;
+                        font-size:15px;
+                        box-sizing:border-box;
+                        outline:none;
+                        }                    
+
+                .gender{
+                        display:flex;
+                        align-items:center;
+                        gap:15px;
+                        margin-bottom: 15px;
+                        }
+                .gender label{
+                        margin-bottom: 0;
+                }
+                input:focus,
+                select:focus{
+                                border-color:#1a73e8;
+                                box-shadow:0 0 5px rgba(26,115,232,0.3);
+                                }
+
+                button{
+                        background:#1a73e8;
+                        color:white;
+                        border:none;
+                        padding:12px 25px;
+                        border-radius:6px;
+                        font-size:16px;
+                        cursor:pointer;
+                        transition:0.3s;
+                        box-shadow:0 3px 10px rgba(0,0,0,0.15);
+                        }
+
+                button:hover{
+                        background:#1558b0;
+                        transform:translateY(-1px);
+
+                        }
+                .button-container{
+                        text-align: right;
+                }
+                span{
+                        color:#e53935;
+                        font-weight:bold;
+                        font-size:16px;
+                        }
+
+                fieldset{
+                        border:none;
+                        background:#ffffff;
+                        border-radius:10px;
+                        padding:20px;
+                        margin-bottom:20px;
+                        box-shadow:0 2px 10px rgba(0,0,0,0.08);
+                        }   
+                legend{ 
+                        text-align: center;
+                        color: #1a73e8;
+                        font-size: 18px;
+                        font-weight:bold;
+                        padding:0 10px;
+                        }    
+                form:hover{
+                        box-shadow:0 10px 25px rgba(0,0,0,0.15);
+
+                }
+                 @media (max-width:768px){
+
+                        form{
+                              width:95%;
+                              padding:20px;
+                        }
+                 }
+
+                label{
+                        display: block;
+                        margin-bottom:6px;
+                        font-weight:600;
+                        }                
+                
+                *{
+                        transition: 0.3s;
+                }
+
+                .form-group{
+                        margin-bottom:20px;
+                }
+              </style>
+        </head>
+    <body>
+        <h3>Student Information</h3>
+        <form action="vighfile.2.html"
+                target="_blank"> 
+            <fieldset>
+                    <legend> Personal Information</legend>
+                    <label for="name"> Name:<span>*</span> </label>
+                    <input type="text"
+                            name="name"
+                            id="name"
+                            pattern="[A-Za-z ]+"
+                            required>
+
+                    <label for="DOB"> DOB<span>*</span> </label>
+                    <input  type="date" name="DOB" id="DOB"
+                            required>
+
+                    <label for="gender"> Gender:<span>*</span></label>
+                    <div class="gender"> 
+                    <input type="radio" name="gender" id="Male" required>
+                    <label for="Male">Male</label>
+                    <input type="radio" name="gender" id="Female">
+                    <label for="Female">Female</label></div>            
+                                                                   
+                    <label for="Bgroup"> Blood Group:<span>*</span> </label>
+                    <select name="Bgroup" id="Bgroup" required>
+                    <option value="" disabled selected>Select Blood Group</option>                                    
+                        <option value="A+">A+</option>
+                        <option value="A-">A-</option>
+                        <option value="B+">B+</option>
+                        <option value="B-">B-</option>
+                        <option value="O+">O+</option>
+                        <option value="O-">O-</option>
+                        <option value="AB+">AB+</option>
+                        <option value="AB-">AB-</option>
+                        </select>
+            </fieldset> <hr>
+
+            <fieldset>
+                    <legend> Contact Information </legend>
+                    <div class="vigh"> 
+                    <label for="Mno"> Mobile No:<span>*</span> </label>
+                    <input type="text" name="Mno" id="Mno"
+                    pattern="[0-9]{10}"
+                    maxlength="10"
+                    required> 
+
+                    <label for="email"> Email Address:<span>*</span> </label>
+                    <input type="email" name="email" id="email">
+
+                    <label for="Gno"> Parent Contact No:<span>*</span> </label>
+                    <input type="text" name="Gno" id="Gno"
+                    pattern="[0-9]{8,10}"
+                    maxlength="10">
+
+                    <label for="cno"> Emergency No:<span>*</span> </label>
+                    <input type="text" name="cno" id="cno"
+                    pattern="[0-9]{8,10}"
+                    maxlength="10">                       
+                    </div>
+            </fieldset><hr>
+
+            <fieldset>
+                    <legend> Address </legend>
+                    <label for="HouseNo"> HouseNo:<span>*</span> </label>
+                    <input type="text" name="HouseNo" id="HouseNo"
+                    required>
+
+                    <label for="City"> City: </label>
+                    <input type="text" name="City" id="City"> 
+
+                    <label for="State"> State:<span>*</span> </label>
+                    <input type="text" name="State" id="State">
+
+                    <label for="pincode"> pincode:<span>*</span> </label>
+                    <input type="text" name="pincode" id="pincode"
+                    pattern="[0-9]{5,6}"
+                    maxlength="6"
+                    required> 
+
+                    <label for="Country"> Country:<span>*</span> </label>                 
+                    <input type="text" name="Country" id="Country" pattern="[A-Za-z ]+" required>
+                    <hr>
+
+                    <div class="button-container">
+                        <button type="submit"> Next </button>
+                    </div>                    
+            </fieldset>                          
+        </form>
+    </body>
+</html>
+
+        
